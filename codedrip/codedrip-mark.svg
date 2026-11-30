@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <!-- CodeDrip's mark: the favicon's outlined drop in a bordered square. The
+       generator's rasterizer draws strokes one pixel wide and ignores
+       transforms and rx, so the border and the outline are each a filled
+       shape with a smaller one in the ground colour on top. -->
+  <rect width="32" height="32" fill="#38C8FF"/>
+  <rect x="1.5" y="1.5" width="29" height="29" fill="#18211F"/>
+  <path fill="#38C8FF" d="M16 5.35C19.75 10.35 23.5 14.725 23.5 19.1C23.5 23.242 20.142 26.6 16 26.6C11.857 26.6 8.5 23.242 8.5 19.1C8.5 14.725 12.25 10.35 16 5.35Z"/>
+  <path fill="#18211F" d="M16 8.795C18.775 12.495 21.55 15.732 21.55 18.97C21.55 22.035 19.065 24.52 16 24.52C12.935 24.52 10.45 22.035 10.45 18.97C10.45 15.732 13.225 12.495 16 8.795Z"/>
+</svg>

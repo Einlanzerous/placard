@@ -62,7 +62,9 @@ raises a front-page alert when the answer is a login redirect.
    mark whose light and dark adaptations genuinely differ commits
    `<service>-mark-light.svg` / `-dark.svg` alongside — each drives its own
    PNG, and the shared SVG covers whichever variant has no file of its own.
-2. Add the service's row to `services.json`.
+2. Add the service's row to `services.json`, and its directory to the
+   `//go:embed` line in `assets.go` (embed directives are static; the API
+   and catalog tests fail until it is there).
 3. `go run ./cmd/placard gen .` — rasterizes svg-sourced PNGs and writes the
    `-dev.png` siblings.
 4. Commit everything. CI regenerates and fails the build if the generated
