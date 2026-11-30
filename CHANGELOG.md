@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.0](https://github.com/Einlanzerous/placard/compare/v0.8.0...v0.9.0) (2026-11-30)
+
+
+### Features
+
+* **marks:** add the CodeDrip mark (DRIP-23) ([#21](https://github.com/Einlanzerous/placard/issues/21)) ([cfea27e](https://github.com/Einlanzerous/placard/commit/cfea27eae5cb1b6b3690daf6704b0d6d4a691383))
+
 ## [0.8.0](https://github.com/Einlanzerous/placard/compare/v0.7.0...v0.8.0) (2026-11-21)
 
 
