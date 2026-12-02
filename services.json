@@ -91,6 +91,13 @@
       "raster_from_svg": true,
       "note": "The estate learning feed (DRIP-23). One mark for both surfaces, the same as CodeDrip's favicon (web/public/favicon.svg in the codedrip repo): a blue-bordered chalkboard-green square holding an outlined neon-blue drop. The favicon strokes the border and the drop; here each is a filled shape with a smaller one in the ground colour on top, and the path has no transform, because the generator's rasterizer draws strokes one pixel wide and ignores transforms and rx. Square by construction: the 32x32 viewBox is 1:1.",
       "legacy_source": "codedrip@main/web/public/favicon.svg"
+    },
+    {
+      "slug": "sextant",
+      "name": "Sextant",
+      "raster_from_svg": true,
+      "note": "The ATS-first role discovery service (SXT-104). Mark is the Logo frame of the Sextant design canvas (claude.ai artifact PxJqPcQtxjR1BfrPCR9EBo, project/Logo.dc.html), one mark for both surfaces: the line-drawn sextant in cream on the deep-sea teal launcher tile. The design draws the glyph with strokes in a 32x32 viewBox and the tile as a CSS rounded square; here the glyph is pre-scaled to 70% of a 160x160 tile with the stroke width scaled to match, and the tile is an arc path, because the generator's rasterizer ignores transforms and rx. Square by construction.",
+      "legacy_source": "none"
     }
   ]
 }
