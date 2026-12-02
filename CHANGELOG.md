@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.10.0](https://github.com/Einlanzerous/placard/compare/v0.9.0...v0.10.0) (2026-12-02)
+
+
+### Features
+
+* **heitan:** add Heitan's 站 mark to the asset store (SERV-407) ([#25](https://github.com/Einlanzerous/placard/issues/25)) ([7dbc8b8](https://github.com/Einlanzerous/placard/commit/7dbc8b8a89e9ddfb99aadfa0ada4bd0a17c93da6))
+* **sextant:** add the Sextant mark (SXT-104) ([#23](https://github.com/Einlanzerous/placard/issues/23)) ([2b6906c](https://github.com/Einlanzerous/placard/commit/2b6906cd3d78e58792512a8f6a5f3305669ef062))
+
 ## [0.9.0](https://github.com/Einlanzerous/placard/compare/v0.8.0...v0.9.0) (2026-11-30)
 
 
