@@ -64,6 +64,13 @@
       "legacy_source": "cook_book@main/frontend/public/favicon.svg"
     },
     {
+      "slug": "heitan",
+      "name": "Heitan",
+      "raster_from_svg": true,
+      "note": "The estate's MCP gateway (heitan repo). The kanji 站 (station, depot; the second half of 兵站 / heitan) in white heavy gothic on a #E8282B tile, glyph outlined from Noto Sans CJK JP Black (SIL OFL) so there is no font dependency. Red and not vermilion: vermilion read too close to Switchyard's tile at small sizes (SERV-407). Full-bleed and square; one SVG drives both variants. Supersedes the plain \"He\" initials.",
+      "legacy_source": "none — heitan@main/assets/heitan.svg is the canonical copy"
+    },
+    {
       "slug": "placard",
       "name": "Placard",
       "color": "#b8ff2e",
