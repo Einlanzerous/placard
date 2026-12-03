@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.1](https://github.com/Einlanzerous/placard/compare/v0.10.0...v0.10.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **lyceum:** replace the diamond mark with the bookshelf mark (LYCM-143) ([#26](https://github.com/Einlanzerous/placard/issues/26)) ([f846915](https://github.com/Einlanzerous/placard/commit/f84691562f792f8df1e10f171803a67f5e8db939))
+
 ## [0.10.0](https://github.com/Einlanzerous/placard/compare/v0.9.0...v0.10.0) (2026-12-02)
 
 
