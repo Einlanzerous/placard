@@ -4,7 +4,7 @@
     {
       "slug": "lyceum",
       "name": "Lyceum",
-      "note": "The only mark that rendered in the launcher pre-Placard. PNG seeded from the service repo, same image for both surfaces.",
+      "note": "The bookshelf mark (LYCM-143), replacing a diamond outline that read as genzo's ring in the launcher. PNG rendered in the service repo (brand/lyceum-logo.png), same image for both surfaces; it carries its own dark tile.",
       "legacy_source": "lyceum@main/brand/lyceum-logo.png"
     },
     {
