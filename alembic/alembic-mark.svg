@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 112" width="512" height="512">
+  <!-- Alembic's launcher tile for dark surfaces (ALMB-52): brand/mark.svg from the alembic repo,
+       unchanged, centred on the design's dark-theme background token. Do not redraw here; change
+       the brand file and compose again. -->
+  <rect width="112" height="112" fill="#0a0706"/>
+<svg x="40" y="11" width="32" height="90" xmlns="http://www.w3.org/2000/svg" viewBox="16 -2 32 90" fill="none" stroke="#f6e8da" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+  <!-- The Alembic mark in full colour, for dark backgrounds. See README.md. -->
+  <path class="bulb" d="M23 20V9c0-5 4-8 9-8s9 3 9 8v11" fill="#ff6a1f" stroke="#ff6a1f"/>
+  <rect class="collar" x="19" y="20" width="26" height="6" rx="2" fill="#f6e8da"/>
+  <path class="glass" d="M24 26h16v22c0 5-2 9-5 15l-3 6-3-6c-3-6-5-10-5-15z" fill="#103a2b"/>
+  <path class="liquid" d="M26 44h12v4c0 4-2 8-4.5 13L32 65l-1.5-4C28 56 26 52 26 48z" fill="#35ffa0" stroke="none" opacity=".85"/>
+  <path class="drop" d="M32 70c-3 5-5 8-5 11a5 5 0 0010 0c0-3-2-6-5-11z" fill="#ff6a1f" stroke="none"/>
+</svg>
+</svg>
