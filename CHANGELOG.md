@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.11.0](https://github.com/Einlanzerous/placard/compare/v0.10.1...v0.11.0) (2026-12-25)
+
+
+### Features
+
+* **alembic:** add Alembic's mark to the asset store (ALMB-52) ([fad6143](https://github.com/Einlanzerous/placard/commit/fad6143d333681398c09398619ca8a0ec3ec56b7))
+* **alembic:** add Alembic's mark to the asset store (ALMB-52) ([cc7802e](https://github.com/Einlanzerous/placard/commit/cc7802e47a7e1393d0cb3831d297c81f643f55b5))
+
 ## [0.10.1](https://github.com/Einlanzerous/placard/compare/v0.10.0...v0.10.1) (2026-12-03)
 
 
