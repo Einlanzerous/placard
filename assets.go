@@ -11,5 +11,5 @@ package placard
 import "embed"
 
 //go:embed services.json
-//go:embed all:argosy all:switchyard all:lyceum all:placard all:chronicle all:catenary all:satlink all:sextant all:commonplace all:genzo all:codedrip all:heitan all:alembic
+//go:embed all:argosy all:switchyard all:lyceum all:placard all:chronicle all:catenary all:satlink all:sextant all:commonplace all:genzo all:codedrip all:heitan all:alembic all:freeboard all:arcus all:plimsoll
 var Assets embed.FS
