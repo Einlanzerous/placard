@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.11.0](https://github.com/Einlanzerous/placard/compare/v0.10.1...v0.11.0) (2026-12-31)
+
+
+### Features
+
+* **alembic:** add Alembic's mark to the asset store (ALMB-52) ([fad6143](https://github.com/Einlanzerous/placard/commit/fad6143d333681398c09398619ca8a0ec3ec56b7))
+* **alembic:** add Alembic's mark to the asset store (ALMB-52) ([cc7802e](https://github.com/Einlanzerous/placard/commit/cc7802e47a7e1393d0cb3831d297c81f643f55b5))
+* **marks:** new Satlink and CodeDrip marks, first marks for Freeboard, Arcus and Plimsoll (SERV-522) ([1ee92b8](https://github.com/Einlanzerous/placard/commit/1ee92b8635b1ba49e5e1ce54856b73864f637976))
+* **marks:** new Satlink and CodeDrip marks, first marks for Freeboard, Arcus and Plimsoll (SERV-522) ([ded7c87](https://github.com/Einlanzerous/placard/commit/ded7c874ef8d6c58e1e62f776d65a1334bb10522))
+
 ## [0.10.1](https://github.com/Einlanzerous/placard/compare/v0.10.0...v0.10.1) (2026-12-03)
 
 
